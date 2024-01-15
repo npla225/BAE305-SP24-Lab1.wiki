@@ -5,11 +5,9 @@
 Lab goal; summary of work performed; summary of outcome. The main goal of this lab is to measure and verify the resistance of various resistors, capacitance of various capacitors, the voltage output of the DC power supply and the validity of the function generator's output. For the capacitors and resistors the resistance and capacitance from the manufacturer were documented and then the components actual properties were then tested using a digital multimeter and the results were compared. Similarly all three outputs of the digital multimeter were tested using this same procedure. The main output was tested at 1.5V, 7V, and 12V. The second output was tested at both 3.3V and 5V modes followed by the 12V output. The function generator was then tested using the oscilloscope and the digital multimeter using four different methods: counting the squares on the screen, using the cursors to find the peak amplitude and frequency, the measurement feature, and then using  the digital multimeter. After concluding the lab we found that the resistors generated tolerance values ranging from 0.4% to 6.06% and the capacitors ranged from 1.9% to 5%. The DC power supply had higher percent difference at lower voltage settings which could be an indication of the state of the digital multimeter and the power supply itself. After testing all four methods for the frequency generator, the voltage amplitude was off on all methods by 2V even though the settings on the function generator were set to output 10V. The frequency values also differed by 8.95% to 12.5% which shows the current state that the function generator is in.
 
 # Materials
-List materials used in the lab (not the testing equipment, but that used to build the lab project) 22 ohm, 2 kiloohm, 10 kiloohm, and 3.3 megaohm resistors
+22 ohm, 2 kiloohm, 10 kiloohm, and 3.3 megaohm resistors
 0.001 microfarad, 0.01 microfarad, 10 microfarad and 100 microfarad capacitors
 # Assembly Procedures
-Provide basic summary of steps performed in lab (Do not copy and paste from lab assignment.) The important part here is to provide detail that you had to develop in the lab which will be more important in later labs.
-You must include Schematics, Engineering Drawings, and Programming if appropriate in this section.
 
 Resistor/capacitor assembly
 1. Record the existing resistance/capacitance running through the cables without any components connected
@@ -26,15 +24,13 @@ Function generator assembly
 3. Connect the lead of the oscilloscope to the positive terminal of the function generator
 4. Adjust the settings of the function generator to 2 kilohertz frequency and 10V amplitude 
 
-I am now including an image as an example: 
-![](https://github.com/joedvorak/BAE305-Sp19-Lab1/blob/master/Repository%20Creation.png)
 # Test Equipment
-List multimeters and other equipment used for testing and creating results.  Digital Multimeter, DC power supply, AC function generator, oscilloscope 
+Digital Multimeter, DC power supply, AC function generator, oscilloscope 
 # Test Procedures
-How did you test the system to get your results
 
 Resistance/Capacitance Testing
-1. Record reading from the digital multimeter
+1. Record existing resistance/capacitance measurement from the digital multimeter without any component connected
+1. Record resistance/capacitance reading from the digital multimeter
 2. Subtract the existing condition from the collected measurement and record the data
 3. Repeat steps 1 and 2 for all four resistors and capacitors 
 
@@ -52,6 +48,7 @@ DC Power Supply Testing
 
 Function Generator Testing
 1. Record expected output values for the function generator of 10V for amplitude and 2kilohertz for frequency
+
 Counting Squares
 2. Count the number of squares from the crest to trough
 3. Multiply the value by 2 to get the wave amplitude in volts and record
@@ -71,7 +68,6 @@ Fluke DMM
 11. Using the frequency setting on the digital multimeter record the frequency in kilohertz
 
 # Test Results
-What are your results?
 
 The 22ohm,2kiloohm,and 10kiloohm resistor values were within their specified tolerance ranges. The 3.3 megaohm resistor fell outside of the +/- 5% tolerance range with a value of 3.49 megaohms, -6.6% difference from the labeled value.
 
