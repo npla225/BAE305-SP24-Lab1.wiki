@@ -78,8 +78,9 @@ The DC power supplies main output generated negative percent differences for the
 The four methods used to measure the function generator output all resulted in different values. The amplitude voltage for each method measured out to roughly 12V which is off by 2V from the output setting on the function generator. The resulting frequency values also varied for each method resulting in values from 2.17 to 2.25 kilohertz. The method that resulted in readings closest to the set values on the function generator was using the digital multimeter that measured a 11.68V(16.81%) amplitude and 2.17(8.95%) kilohertz frequency.
 
 # Discussion
-Did you make any design decisions that had an impact on the results? How did they impact the results? What do the results mean?
+
 Discussion Question 1: Do the instruments agree with each other? Why? 
 For the DC power supply the measurements do not agree with each other. This could be a result of the the main outlet not having a fixed setting and experiencing connection losses in the system resulting in a decreased power output. It is also possible that the digital multimeter through its continued use now has difficulty producing accurate measurements at lower voltages.
+
 Discussion Question 2: Do the instruments agree? Why? 
 For the function generator, not only did the amplitude and frequency measurements vary between each testing method but they also differed from the settings of the generator itself. The output voltage of the function generator was set to 10V but registered approximately 12V for all four methods. This could be the result of the function generator being in poor condition. The frequencies measured were all above the 2 kilohertz that the generator was set to as well but with lower percent differences overall with the most accurate readings resulting from the measurement tool and the digital multimeter reading. The larger differences between the counting squares method and using cursors could be due to operator error.  
