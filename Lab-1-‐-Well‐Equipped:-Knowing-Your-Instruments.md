@@ -65,6 +65,7 @@ Measurement Feature
 7.Using the measure button record the displayed values for amplitude and frequency
 
 Fluke DMM
+
 8. Attach the leads of the digital multimeter to the positive and negative terminals of the function generator
 9. Using the voltage setting record the voltage of the function generator
 10. Multiply the recorded voltage by 2 and then multiply the value by sqrt(2) to find the amplitude voltage
