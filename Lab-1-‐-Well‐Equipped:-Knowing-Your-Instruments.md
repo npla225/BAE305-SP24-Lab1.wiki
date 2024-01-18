@@ -2,7 +2,7 @@
 
 # By: Noah Lane, Lilly Schlaug 
 # Summary
-The main goal of this lab is to measure and verify the resistance of various resistors, capacitance of various capacitors, the voltage output of the DC power supply and the function generator signal. To begin, the capacitors and resistors labeled values were documented and then the actual values were determined using a digital multimeter(DMM) to determine if the values were within tolerance limits. Next, all three outputs of the D.C. power supply were tested by clipping the DMM to the output leads. The main output was then tested at 1.5V, 7V, and 12V followed by the second output at both 3.3V and 5V modes and then the last output at 12V. The function generator was the last implement to be tested using four different methods: counting the squares on the oscilloscope screen, using the cursors to find the peak amplitude and frequency, the measurement feature, and then using  the DMM. After concluding the lab we found that the resistors exceeded tolerance limits above 3.3 megaohms while all capacitors maintained specified tolerances. The DC power supply had the greatest errors at lower voltage settings which could be an indication of the state of the DMM and the power supply itself. After testing all four methods for the frequency generator, the voltage amplitude was off on all methods by 2V even though the function generator output was set to 10V. The frequency values also differed by 8.95% to 12.5% error indicating that the equipment could use some repairs.
+The main goal of this lab is to measure and verify the resistance of various resistors, capacitance of various capacitors, the voltage output of the DC power supply and the function generator signal. To begin, the capacitors and resistors labeled values were documented and then the actual values were determined using a digital multimeter(DMM) to determine if the values were within tolerance limits. Next, all three outputs of the D.C. power supply were tested by clipping the DMM to the output leads. The main output was then tested at 1.5V, 7V, and 12V followed by the second output at both 3.3V and 5V modes and then the last output at 12V. The function generator was the last implement to be tested using four different methods: counting the squares on the oscilloscope screen, using the cursors to find the peak amplitude and frequency, the measurement feature, and then using  the DMM. After concluding the lab we found that the resistors exceeded tolerance limits above 3.3 megaohms while all capacitors maintained specified tolerances. The D.C. power supply had the greatest errors at lower voltage settings which could be an indication of the state of the DMM and the power supply itself. After testing all four methods for the frequency generator, the voltage amplitude was off on all methods by 2V even though the function generator output was set to 10V. The frequency values also differed by 8.95% to 12.5% error indicating that the equipment could use some repairs.
 
 # Materials
 22 ohm, 2 kiloohm, 10 kiloohm, and 3.3 megaohm resistors
@@ -32,13 +32,13 @@ DMM, D.C. power supply, AC function generator, oscilloscope
 
 Resistance/Capacitance Testing
 1. Record existing resistance/capacitance measurement from the digital multimeter without any component connected
-1. Record resistance/capacitance reading from the digital multimeter
+1. Record resistance/capacitance reading from the DMM
 2. Subtract the existing condition from the collected measurement and record the data
 3. Repeat steps 1 and 2 for all four resistors and capacitors 
 
-DC Power Supply Testing
+D.C. Power Supply Testing
 1. Begin with leads in the main output
-2. Record the voltage listed on the screen of the DC power supply
+2. Record the voltage listed on the screen of the D.C. power supply
 3. Activate the current and record the active voltage measurement 
 4. Turn off the current and adjust the voltage 
 5.Repeat steps 3 and 4 for 7V, and 12V main output settings
@@ -82,7 +82,7 @@ Fluke DMM
 |10000|5%|9.96*10^3|-0.41|
 |3.3*10^6|5%|3.50*10^6|-6.06|
 
-The 22ohm,2kiloohm,and 10kiloohm resistor values were within their specified tolerance ranges. The 3.3 megaohm resistor fell outside of the +/- 5% tolerance range with a value of 3.49 megaohms, -6.6% difference from the labeled value.
+The 22 ohm,2 kiloohm, and 10 kiloohm resistor values were within their specified tolerance ranges. The 3.3 megaohm resistor fell outside of the +/- 5% tolerance range with a value of 3.49 megaohms, -6.6% difference from the labeled value.
 
 | Capacitor | Tolerance | Actual Capacitance | Percent Error |
 |-----------|-----------|--------------------|---------------|
@@ -91,7 +91,7 @@ The 22ohm,2kiloohm,and 10kiloohm resistor values were within their specified tol
 |10|N/A|10.24|2.40|
 |100|N/A|98.1|-1.91|
 
-The capacitors yielded smaller differences when compared to the resistors with tolerance values ranging from 1.9% to 5% difference from their labeled values. the 0.01 and 0.001 microfarad capacitors had tolerance ranges listed of +/- 10% and both fell in this range with 0.0105microfarads(5%) and 0.00103microfarads(3%) respectively.
+The capacitors yielded smaller differences when compared to the resistors with tolerance values ranging from 1.9% to 5% difference from their labeled values. the 0.01 and 0.001 microfarad capacitors had tolerance ranges listed of +/- 10% and both fell in this range with 0.0105 microfarads(5%) and 0.00103 microfarads(3%) respectively.
 
 | Output | Voltage | Actual Voltage | Percent Error |
 |--------|---------|----------------|---------------|
@@ -111,13 +111,13 @@ The DC power supplies main output generated negative percent differences for the
 |3|12.2|22|2.18|9.1|
 |4|11.68|16.81|2.18|8.95|
 
-The four methods used to measure the function generator output all resulted in different values. The amplitude voltage for each method measured out to roughly 12V which is off by 2V from the output setting on the function generator. The resulting frequency values also varied for each method resulting in values from 2.17 to 2.25 kilohertz. The method that resulted in readings closest to the set values on the function generator was using the digital multimeter that measured a 11.68V(16.81%) amplitude and 2.17(8.95%) kilohertz frequency.
+The four methods used to measure the function generator output all resulted in different values. The amplitude voltage for each method measured out to roughly 12V which is off by 2V from the output setting on the function generator. The resulting frequency values also varied for each method resulting in values from 2.17 to 2.25 kilohertz. The method that resulted in readings closest to the set values on the function generator was using the DMM, measuring an 11.68V(16.81%) amplitude and 2.17(8.95%) kilohertz frequency.
 
 # Discussion
 
 Discussion Question 1: Do the instruments agree with each other? Why? 
 
-For the DC power supply the measurements do not agree with each other. This could be a result of the the main outlet not having a fixed setting and experiencing connection losses in the system resulting in a decreased power output. It is also possible that the DMM through its continued use now has difficulty producing accurate measurements at lower voltages.
+For the D.C. power supply the measurements do not agree with each other. This could be a result of the the main outlet not having a fixed setting and experiencing connection losses in the system resulting in a decreased power output. It is also possible that the DMM through its continued use now has difficulty producing accurate measurements at lower voltages.
 
 Discussion Question 2: Do the instruments agree? Why? 
 
